@@ -1,5 +1,5 @@
 {
-  "version": "1.2.0",
+  "version": "1.3.0",
   "url": "https://github.com/winkliii/PublicareAlbume/raw/main/OrbanPhoto-Album.pkg",
-  "notes": "Aplicatia verifica albumele de pe site si te anunta daca ceva nu e in regula, cu buton Repara."
+  "notes": "Merge si cu site-uri WordPress: aplicatia recunoaste singura daca site-ul e Joomla sau WordPress."
 }
