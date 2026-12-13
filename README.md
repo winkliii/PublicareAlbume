@@ -4,9 +4,9 @@ Publică automat albume foto de pe Mac în Portofoliul unui site Joomla cu SP Si
 
 ## Descărcare
 
-**[OrbanPhoto-Album.pkg](https://github.com/winkliii/PublicareAlbume/raw/main/OrbanPhoto-Album.pkg)** — versiunea 1.1.5, pentru macOS 13 sau mai nou, semnat și notarizat de Apple.
+**[OrbanPhoto-Album.pkg](https://github.com/winkliii/PublicareAlbume/raw/main/OrbanPhoto-Album.pkg)** — versiunea 1.2.0, pentru macOS 13 sau mai nou, semnat și notarizat de Apple.
 
-SHA-256: `9af91aa57b62caf4a57e8f703eaa1cc27232f26ddba938407641e7d8c7f0aacb`
+SHA-256: `f9fab1fefaaa9f56fb7198e0b631b8d84efe1878d7be0469428c3da793557a34`
 
 ## Ce face
 

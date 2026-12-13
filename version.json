@@ -1,5 +1,5 @@
 {
-  "version": "1.1.5",
+  "version": "1.2.0",
   "url": "https://github.com/winkliii/PublicareAlbume/raw/main/OrbanPhoto-Album.pkg",
-  "notes": "Fereastra se adapteaza la orice marime. In Stare: albumele ascunse cu Vezi galeria si Publica."
+  "notes": "Aplicatia verifica albumele de pe site si te anunta daca ceva nu e in regula, cu buton Repara."
 }
