@@ -4,15 +4,21 @@ Publică automat albume foto de pe Mac în Portofoliul unui site Joomla cu SP Si
 
 ## Descărcare
 
-**[OrbanPhoto-Album.pkg](https://github.com/winkliii/PublicareAlbume/raw/main/OrbanPhoto-Album.pkg)** — versiunea 1.0.4, pentru macOS, semnat și notarizat de Apple.
+**[OrbanPhoto-Album.pkg](https://github.com/winkliii/PublicareAlbume/raw/main/OrbanPhoto-Album.pkg)** — versiunea 1.1.1, pentru macOS 13 sau mai nou, semnat și notarizat de Apple.
 
-SHA-256: `ed2d95f91e574d34198265e44dab715447d723baf25143848bcca2d3ee346d46`
+SHA-256: `08288e88268d6393782b1cccc1f68626d1f2b62de1479511271c04327657d283`
+
+## Ce face
+
+- Aplicația OrbanPhoto Album: starea încărcării, istoricul albumelor, albumele și categoriile de pe site, ajutor și verificare de actualizări.
+- La configurare alegi folderul de lucru. În el apar singure categoriile și câte un folder pentru fiecare album de pe site.
+- Un folder nou de album este micșorat, comprimat și urcat pe site ca album ascuns; `publica.txt` îl publică.
 
 ## Instalare
 
-1. Dublu-click pe `OrbanPhoto-Album.pkg` și urmezi pașii.
-2. La final se deschide configurarea: alegi folderul urmărit, lipești cheia secretă și scrii adresa site-ului.
+1. Dublu-click pe `OrbanPhoto-Album.pkg` și urmezi pașii. Aplicația se deschide singură.
+2. Alegi folderul de lucru, scrii adresa site-ului, lipești cheia secretă și apeși „Instalează și pornește”.
 
-Pe site trebuie instalată și activată extensia `plg_system_opalbum.zip`, care vine în pachet (după instalare o găsești în Aplicații > OrbanPhoto Album).
+Pe site trebuie instalată și activată extensia `plg_system_opalbum.zip`, care vine în aplicație (Ajutor > Extensia pentru site).
 
 Detalii complete: [Instructiuni.txt](Instructiuni.txt)
