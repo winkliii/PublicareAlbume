@@ -1,0 +1,79 @@
+ORBANPHOTO - ALBUME AUTOMATE PE SITE
+====================================
+
+Ce face programul
+-----------------
+Urmareste un folder de pe Mac. Cand apare un album nou, il pregateste
+pentru site (latura lunga 1920 px, compresie fara pierdere vizibila,
+in stilul JPEGmini) si il urca in Portofoliu ca album ASCUNS.
+Nu e nevoie de FTP si nici de logare pe site.
+
+Structura folderului
+--------------------
+   Site/
+     Nunta/
+       Ana si Mihai/        <- un album = un folder
+         coperta.jpg        <- poza numita "coperta" devine coperta
+         001.jpg, 002.jpg ...
+     Cununie/  Botez/  Save The Date/  Trash The Dress/  Majorat/
+
+Numele folderului albumului devine titlul albumului pe site.
+Pune toate pozele in folder. Programul asteapta 3 minute dupa ultima
+poza copiata, apoi incepe sa urce.
+
+Ce primesti in folderul albumului
+---------------------------------
+ - "SITE - ascuns.txt": albumul e pe site, dar nu apare inca in Portofoliu.
+   Fisierul contine linkul de previzualizare.
+ - Ca sa-l publici: pune in folder un fisier gol numit  publica.txt
+   In cam un minut albumul apare pe site. Apoi vezi "SITE - publicat.txt"
+   cu linkul public, iar publica.txt este sters.
+ - "SITE - eroare.txt": ceva n-a mers. Programul reincearca singur.
+ - Daca albumul exista deja pe site (de exemplu urcat de pe alt Mac),
+   programul NU il dubleaza. Scrie doar linkul albumului existent.
+
+Albumele care erau deja in folder cand ai instalat programul NU se urca.
+Doar cele noi se urca.
+
+INSTALARE PE MAC (o singura data pe fiecare Mac)
+------------------------------------------------
+1. Dublu-click pe OrbanPhoto-Album.pkg si urmeaza pasii.
+   Programul se pune in Aplicatii > OrbanPhoto Album.
+2. La final se deschide singur Terminalul cu configurarea.
+   Daca ti se cere sa instalezi "Command Line Tools", accepta, apoi
+   deschide Aplicatii > OrbanPhoto Album > Instalare.command.
+3. Alege folderul urmarit. NU alege Desktop, Documents sau Pictures,
+   pentru ca macOS blocheaza acolo programele care ruleaza in fundal.
+   Recomandat: un folder nou, de exemplu  /Users/<numele tau>/Site
+4. Lipeste cheia secreta (vezi mai jos de unde o iei).
+5. Scrie adresa site-ului, de exemplu https://www.siteul-tau.ro
+6. Gata. Programul porneste singur si la fiecare repornire a Mac-ului.
+
+Cheia secreta
+-------------
+Pe site: Administrare > System > Plugins (Extensii > Pluginuri),
+cauta "OrbanPhoto Album Uploader", deschide-l si copiaza campul
+"Cheie secreta". Nu o trimite nimanui. Cine are cheia poate urca albume.
+Pe un al doilea Mac folosesti aceeasi cheie.
+
+Pe un alt site (Joomla + SP Simple Portfolio)
+---------------------------------------------
+1. Pe site: Extensii > Instaleaza > incarca fisierul
+   plg_system_opalbum.zip (din Aplicatii > OrbanPhoto Album).
+2. Deschide pluginul "System - OrbanPhoto Album Uploader":
+   - scrie o cheie secreta lunga (minim 32 de caractere),
+   - "ID album model" = ID-ul unui album existent de pe acel site,
+     a carui pagina va fi copiata pentru albumele noi,
+   - "ID categorie SP Simple Portfolio" = ID-ul categoriei in care
+     intra albumele (il vezi in SP Simple Portfolio > Categorii),
+   - activeaza pluginul si salveaza.
+3. Pe Mac ruleaza Instalare.command si da adresa noului site.
+
+Alte programe (in Aplicatii > OrbanPhoto Album)
+-----------------------------------------------
+ - Test-compresie.command: alegi un folder cu poze si vezi cat de mici
+   ar iesi, fara sa urce nimic pe site.
+ - Dezinstalare.command: opreste programul si il scoate de pe Mac.
+   Pozele tale raman neatinse.
+
+Jurnal (daca ceva nu merge): ~/Library/Logs/OrbanPhotoAlbum.log
