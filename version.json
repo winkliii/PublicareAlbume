@@ -1,5 +1,5 @@
 {
-  "version": "1.1.4",
+  "version": "1.1.5",
   "url": "https://github.com/winkliii/PublicareAlbume/raw/main/OrbanPhoto-Album.pkg",
-  "notes": "Reparat: acces la folderul de pe discul din retea (macOS cere permisiunea o data) si meniul din stanga."
+  "notes": "Fereastra se adapteaza la orice marime. In Stare: albumele ascunse cu Vezi galeria si Publica."
 }
